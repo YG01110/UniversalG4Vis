@@ -1,0 +1,10 @@
+name = "UniversalG4Vis"
+authors = ["Yash Gupta"]
+
+[deps]
+Colors = "5ae59095-9a9b-59fe-a467-6f913c188581"
+CxxWrap = "1f15a43c-97ca-5a2a-ae31-89f07a497df4"
+GLMakie = "e9467ef8-e4e7-5192-8a1a-b1aee30e663a"
+Geant4 = "cf19cd09-fb61-46bb-9cfd-11bc91caeeea"
+GeometryBasics = "5c1252a2-5f33-56bf-86c9-59e7332b4326"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
